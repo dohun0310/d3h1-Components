@@ -238,6 +238,7 @@ __metadata:
   dependencies:
     "@base-ui/react": "npm:^1.10.0"
     "@eslint/js": "npm:^9"
+    "@shadcn/react": "npm:^0.3.1"
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     class-variance-authority: "npm:^0.7.1"
@@ -1935,6 +1936,21 @@ __metadata:
   version: 1.1.2
   resolution: "@rolldown/pluginutils@npm:1.1.2"
   checksum: 10c0/e8efec560238e1e2aa6ac784a81dd6c2c1aae195c9eac1f8f4c1df43a6426d10c4c8c537fed9c5d0a1867b57c3258b7e0bdaff3a426f7d9dc995310b6f22fffe
+  languageName: node
+  linkType: hard
+
+"@shadcn/react@npm:^0.3.1":
+  version: 0.3.1
+  resolution: "@shadcn/react@npm:0.3.1"
+  peerDependencies:
+    "@types/react": ">=19"
+    react: ">=19"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    react:
+      optional: true
+  checksum: 10c0/4de4cdb36adcae9965707471b24826fa60b98553344ab48c551b92009d18923d09a8db6e4e2982e8544a1e8eb772f6ed2534dee5ac5fc67b20f04391e520c1d2
   languageName: node
   linkType: hard
 
