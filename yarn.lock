@@ -232,9 +232,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d3h1/components@workspace:.":
+"@date-fns/tz@npm:^1.5.0":
+  version: 1.5.0
+  resolution: "@date-fns/tz@npm:1.5.0"
+  checksum: 10c0/4ef25eedd55924938fa81b23b949a3425201597e2007f5323db54d50fc19283eca5e2a7963c3d82c99b3adf273e9ea9bc7adfd1c9076e15badd99c593a984ffa
+  languageName: node
+  linkType: hard
+
+"@dohun0310/components@workspace:.":
   version: 0.0.0-use.local
-  resolution: "@d3h1/components@workspace:."
+  resolution: "@dohun0310/components@workspace:."
   dependencies:
     "@base-ui/react": "npm:^1.10.0"
     "@eslint/js": "npm:^9"
@@ -286,13 +293,6 @@ __metadata:
       optional: true
   languageName: unknown
   linkType: soft
-
-"@date-fns/tz@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "@date-fns/tz@npm:1.5.0"
-  checksum: 10c0/4ef25eedd55924938fa81b23b949a3425201597e2007f5323db54d50fc19283eca5e2a7963c3d82c99b3adf273e9ea9bc7adfd1c9076e15badd99c593a984ffa
-  languageName: node
-  linkType: hard
 
 "@emnapi/core@npm:1.11.0":
   version: 1.11.0

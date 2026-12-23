@@ -11,27 +11,27 @@ d3h1 블로그, 이력서, 시간표 마법사에서 함께 쓰기 위한 React 
 
 ## 사용 방법
 
-패키지를 설치합니다. 아직 npm에 배포하지 않았으므로, 이 저장소에서 `yarn pack`으로 만든 파일을 앱에서 설치합니다. 배포한 뒤에는 `yarn add @d3h1/components`로 설치합니다.
+패키지를 설치합니다. 아직 npm에 배포하지 않았으므로, 이 저장소에서 `yarn pack`으로 만든 파일을 앱에서 설치합니다. 배포한 뒤에는 `yarn add @dohun0310/components`로 설치합니다.
 
 ```bash
 # d3h1-Components 저장소에서
 yarn pack -o d3h1-components.tgz
 
 # 앱 저장소에서
-yarn add @d3h1/components@file:../d3h1-Components/d3h1-components.tgz
+yarn add @dohun0310/components@file:../d3h1-Components/d3h1-components.tgz
 ```
 
 전역 CSS에서 Tailwind CSS 다음에 패키지 스타일을 불러옵니다. 패키지 스타일은 테마 변수를 정의하고, 컴포넌트 파일을 Tailwind CSS의 클래스 탐색 대상에 추가합니다.
 
 ```css
 @import "tailwindcss";
-@import "@d3h1/components/styles.css";
+@import "@dohun0310/components/styles.css";
 ```
 
 컴포넌트는 파일 이름으로 불러옵니다.
 
 ```tsx
-import { Button } from "@d3h1/components/button";
+import { Button } from "@dohun0310/components/button";
 ```
 
 ## 개발 환경
