@@ -5,7 +5,7 @@ import { Toggle } from "@/components/ui/toggle"
 
 const weekdays = ["월", "화", "수", "목", "금"]
 
-function WeekdayToggleDemo() {
+function WeekdayToggleDemo({ variant, size }: React.ComponentProps<typeof Toggle>) {
   const [days, setDays] = React.useState(["월", "수"])
   const selectedDays = weekdays.filter((day) => days.includes(day))
 
@@ -15,7 +15,8 @@ function WeekdayToggleDemo() {
         {weekdays.map((day) => (
           <Toggle
             key={day}
-            variant="outline"
+            variant={variant}
+            size={size}
             aria-label={`${day}요일`}
             pressed={days.includes(day)}
             onPressedChange={(pressed) =>
@@ -83,5 +84,7 @@ export const Disabled: Story = {
 }
 
 export const Weekdays: Story = {
-  render: () => <WeekdayToggleDemo />,
+  args: { variant: "outline" },
+  parameters: { controls: { include: ["variant", "size"] } },
+  render: (args) => <WeekdayToggleDemo {...args} />,
 }

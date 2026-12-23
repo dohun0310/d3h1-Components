@@ -89,7 +89,8 @@ export const Invalid: Story = {
 }
 
 export const ChoiceCard: Story = {
-  render: () => (
+  args: { orientation: "horizontal" },
+  render: ({ orientation }) => (
     <FieldSet className="w-96">
       <FieldLegend variant="label">학기 종류</FieldLegend>
       <FieldDescription>시간표를 만들 학기를 고르세요.</FieldDescription>
@@ -99,7 +100,7 @@ export const ChoiceCard: Story = {
             key={semester.value}
             htmlFor={`semester-${semester.value}`}
           >
-            <Field orientation="horizontal">
+            <Field orientation={orientation}>
               <FieldContent>
                 <FieldTitle>{semester.title}</FieldTitle>
                 <FieldDescription>{semester.description}</FieldDescription>
@@ -187,5 +188,6 @@ function TimetableConditionsDemo() {
 }
 
 export const TimetableConditions: Story = {
+  parameters: { controls: { disable: true } },
   render: () => <TimetableConditionsDemo />,
 }
