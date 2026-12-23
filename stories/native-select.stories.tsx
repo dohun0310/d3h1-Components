@@ -9,6 +9,7 @@ import {
 const meta = {
   title: "Components/NativeSelect",
   component: NativeSelect,
+  args: { "aria-label": "학기" },
   argTypes: {
     size: {
       control: "select",
@@ -38,6 +39,7 @@ export const Small: Story = {
 }
 
 export const WithGroups: Story = {
+  args: { "aria-label": "과목" },
   render: (args) => (
     <NativeSelect {...args}>
       <NativeSelectOption value="">과목을 고르세요</NativeSelectOption>

@@ -11,7 +11,7 @@ const meta = {
   },
   render: (args) => (
     <div className="w-80">
-      <Input {...args} />
+      <Input aria-label="글 제목" {...args} />
     </div>
   ),
 } satisfies Meta<typeof Input>
@@ -43,6 +43,7 @@ export const Disabled: Story = {
 export const Invalid: Story = {
   args: {
     type: "email",
+    "aria-label": "이메일",
     placeholder: "이메일을 입력하세요",
     defaultValue: "hello@",
     "aria-invalid": true,
@@ -52,5 +53,7 @@ export const Invalid: Story = {
 export const FileInput: Story = {
   args: {
     type: "file",
+    placeholder: undefined,
+    "aria-label": "첨부 파일",
   },
 }
