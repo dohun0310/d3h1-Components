@@ -94,7 +94,7 @@ export const ChoiceCard: Story = {
     <FieldSet className="w-96">
       <FieldLegend variant="label">학기 종류</FieldLegend>
       <FieldDescription>시간표를 만들 학기를 고르세요.</FieldDescription>
-      <RadioGroup defaultValue="regular">
+      <RadioGroup aria-label="학기 종류" defaultValue="regular">
         {semesterTypes.map((semester) => (
           <FieldLabel
             key={semester.value}

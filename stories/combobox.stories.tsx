@@ -61,7 +61,7 @@ export const Default: Story = {
       />
       <ComboboxContent>
         <ComboboxEmpty>검색 결과가 없습니다.</ComboboxEmpty>
-        <ComboboxList>
+        <ComboboxList aria-label="과목 목록">
           {(course: string) => (
             <ComboboxItem key={course} value={course}>
               {course}
@@ -84,7 +84,7 @@ export const WithClear: Story = {
       />
       <ComboboxContent>
         <ComboboxEmpty>검색 결과가 없습니다.</ComboboxEmpty>
-        <ComboboxList>
+        <ComboboxList aria-label="과목 목록">
           {(course: string) => (
             <ComboboxItem key={course} value={course}>
               {course}
@@ -106,7 +106,7 @@ export const Groups: Story = {
       />
       <ComboboxContent>
         <ComboboxEmpty>검색 결과가 없습니다.</ComboboxEmpty>
-        <ComboboxList>
+        <ComboboxList aria-label="과목 목록">
           {(group: CourseGroup, index: number) => (
             <ComboboxGroup key={group.value} items={group.items}>
               {index > 0 && <ComboboxSeparator />}
@@ -150,7 +150,7 @@ function MultipleDemo() {
       </ComboboxChips>
       <ComboboxContent anchor={anchor}>
         <ComboboxEmpty>검색 결과가 없습니다.</ComboboxEmpty>
-        <ComboboxList>
+        <ComboboxList aria-label="과목 목록">
           {(course: string) => (
             <ComboboxItem key={course} value={course}>
               {course}
@@ -170,6 +170,7 @@ export const WithTriggerButton: Story = {
   render: () => (
     <Combobox items={courses}>
       <ComboboxTrigger
+        aria-label="과목 선택"
         render={
           <Button
             variant="outline"
@@ -179,14 +180,14 @@ export const WithTriggerButton: Story = {
       >
         <ComboboxValue placeholder="과목 선택" />
       </ComboboxTrigger>
-      <ComboboxContent>
+      <ComboboxContent aria-label="과목 검색">
         <ComboboxInput
           showTrigger={false}
           placeholder="과목명 검색"
           aria-label="과목명"
         />
         <ComboboxEmpty>검색 결과가 없습니다.</ComboboxEmpty>
-        <ComboboxList>
+        <ComboboxList aria-label="과목 목록">
           {(course: string) => (
             <ComboboxItem key={course} value={course}>
               {course}
