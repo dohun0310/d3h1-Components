@@ -144,6 +144,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.29.7 || ^8.0.0":
+  version: 8.1.8
+  resolution: "@babel/runtime@npm:8.1.8"
+  checksum: 10c0/4a85d867a7c96e3303b61ad48e6a8b030f19206e0edc602ab99bac0292ebaff13f6aab206fa7d72e5704be9e4c3b981b81ce2c13b4d5e7b49dbc10e6f026747f
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.29.17":
   version: 7.29.17
   resolution: "@babel/template@npm:7.29.17"
@@ -180,10 +187,56 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@base-ui/react@npm:^1.10.0":
+  version: 1.10.0
+  resolution: "@base-ui/react@npm:1.10.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
+    "@base-ui/utils": "npm:0.6.0"
+    "@floating-ui/react-dom": "npm:^2.1.9"
+    "@floating-ui/utils": "npm:^0.2.12"
+    use-sync-external-store: "npm:^1.7.0"
+  peerDependencies:
+    "@date-fns/tz": ^1.2.0
+    "@types/react": ^17 || ^18 || ^19
+    date-fns: ^4.0.0
+    react: ^17 || ^18 || ^19
+    react-dom: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@date-fns/tz":
+      optional: true
+    "@types/react":
+      optional: true
+    date-fns:
+      optional: true
+  checksum: 10c0/cb2e1f23cf5eeb409a6a05a34bfcb41896b830922d34028940885d21217061b2f107b9a2f09e6d0e02c3c7e706cabc461e5d9176b623ea5968e023c6e557af06
+  languageName: node
+  linkType: hard
+
+"@base-ui/utils@npm:0.6.0":
+  version: 0.6.0
+  resolution: "@base-ui/utils@npm:0.6.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
+    "@floating-ui/utils": "npm:^0.2.12"
+    reselect: "npm:^5.3.0"
+    use-sync-external-store: "npm:^1.7.0"
+  peerDependencies:
+    "@types/react": ^17 || ^18 || ^19
+    react: ^17 || ^18 || ^19
+    react-dom: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/0a4e8f6791e1442508703053af7a9064bf44b39a5a6c71ac34571a2182ccc0db942da12c3e43391132e501bf4b5a28bcf28eb653143192cea5a6b5276033b178
+  languageName: node
+  linkType: hard
+
 "@d3h1/components@workspace:.":
   version: 0.0.0-use.local
   resolution: "@d3h1/components@workspace:."
   dependencies:
+    "@base-ui/react": "npm:^1.10.0"
     "@eslint/js": "npm:^9"
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
@@ -191,10 +244,12 @@ __metadata:
     cn: "npm:^0.5.2"
     eslint: "npm:9.39.5"
     eslint-plugin-react-hooks: "npm:^7.1.1"
+    input-otp: "npm:^1.5.0"
     lucide-react: "npm:^1.95.0"
     radix-ui: "npm:^1.9.1"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
+    react-hook-form: "npm:^7.94.0"
     react-resizable-panels: "npm:^4"
     tsdown: "npm:^0.23.11"
     tw-animate-css: "npm:^1.5.0"
@@ -314,7 +369,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@floating-ui/react-dom@npm:^2.0.0":
+"@floating-ui/react-dom@npm:^2.0.0, @floating-ui/react-dom@npm:^2.1.9":
   version: 2.1.10
   resolution: "@floating-ui/react-dom@npm:2.1.10"
   dependencies:
@@ -326,7 +381,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@floating-ui/utils@npm:^0.2.13":
+"@floating-ui/utils@npm:^0.2.12, @floating-ui/utils@npm:^0.2.13":
   version: 0.2.13
   resolution: "@floating-ui/utils@npm:0.2.13"
   checksum: 10c0/5ffdfb0ccf34e078fb255fda8a424dd88f2e1e22fd626ea61a624056eaa669e17b62a5288c9919ba0f30a1807cd499d1648c2b3a5e0fa07c241639ff3e27836e
@@ -2641,6 +2696,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"input-otp@npm:^1.5.0":
+  version: 1.5.0
+  resolution: "input-otp@npm:1.5.0"
+  peerDependencies:
+    react: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
+    react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0.0 || ^19.0.0-rc
+  checksum: 10c0/08e43da5f654a5b93051c92c83a9af6aed8313b218488de41ddb099947e2c9cf6c42e295beb9ad05473e8d1713af64f85fae9185ee0139368702f8a5527b8334
+  languageName: node
+  linkType: hard
+
 "is-extglob@npm:^2.1.1":
   version: 2.1.1
   resolution: "is-extglob@npm:2.1.1"
@@ -2999,6 +3064,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-hook-form@npm:^7.94.0":
+  version: 7.94.0
+  resolution: "react-hook-form@npm:7.94.0"
+  peerDependencies:
+    "@types/react": "*"
+    react: ^16.8.0 || ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/766c6901b8fcacd2ef59c8756bc453ebbfb6d6e5db01bb3189a851d92c7873bb7c762e01501fd08a711e31eff834c6a3e0252740f325a37b336af0d57ed58cd5
+  languageName: node
+  linkType: hard
+
 "react-remove-scroll-bar@npm:^2.3.7":
   version: 2.3.9
   resolution: "react-remove-scroll-bar@npm:2.3.9"
@@ -3068,6 +3146,13 @@ __metadata:
   version: 19.3.1
   resolution: "react@npm:19.3.1"
   checksum: 10c0/f0ed036d1223562c09c8347858ca712733ea6e27a30db709ee9c3f3f176d3e9e767afce735d59956addf3d030102e256bba82dea635fc1bdb0e01107e98fef10
+  languageName: node
+  linkType: hard
+
+"reselect@npm:^5.3.0":
+  version: 5.4.0
+  resolution: "reselect@npm:5.4.0"
+  checksum: 10c0/c8d59ef38b9a8c6a75cd18122b172d6d267b22501a4098b8d3469318fa551081fc8f875bc415e33b405cbca727d32fbe5aab4410546e17308a63862abc53746b
   languageName: node
   linkType: hard
 
@@ -3437,6 +3522,15 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/161599bf921cfaa41c85d2b01c871975ee99260f3e874c2d41c05890d41170297bdcf314bc5185e7a700de2034ac5b888e3efc8e9f35724f4918f53538d717c9
+  languageName: node
+  linkType: hard
+
+"use-sync-external-store@npm:^1.7.0":
+  version: 1.7.0
+  resolution: "use-sync-external-store@npm:1.7.0"
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/6bae7cb778ce611131ec830c4e469fbc2872acefc25d2e4cf1c28b8628690689770742a9f2f0642c95134f9c77041fee60f0352f81ca43f96643b0ed01774726
   languageName: node
   linkType: hard
 
