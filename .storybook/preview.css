@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../src/styles.css";
+
+@source "../stories";
+
+/* 앱에서 next/font로 넣는 Pretendard를 스토리에서도 같은 이름으로 씀 */
+:root {
+  --font-pretendard: "Pretendard Variable";
+}
