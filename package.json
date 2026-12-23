@@ -1,0 +1,50 @@
+{
+  "name": "@d3h1/components",
+  "version": "0.1.0",
+  "description": "d3h1 서비스에서 함께 쓰는 React 컴포넌트",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    "./styles.css": "./dist/styles.css",
+    "./*": {
+      "types": "./dist/components/ui/*.d.ts",
+      "default": "./dist/components/ui/*.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "prepack": "tsdown"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "cn": "^0.5.2",
+    "lucide-react": "^1.95.0",
+    "radix-ui": "^1.9.1",
+    "tw-animate-css": "^1.5.0"
+  },
+  "peerDependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwindcss": "^4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsdown": "^0.23.11",
+    "typescript": "^6",
+    "typescript-eslint": "^8.77.0"
+  },
+  "packageManager": "yarn@4.19.0"
+}
