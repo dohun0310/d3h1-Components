@@ -8,6 +8,12 @@ const eslintConfig = defineConfig([
   js.configs.recommended,
   tseslint.configs.recommended,
   reactHooks.configs.flat.recommended,
+  {
+    rules: {
+      // shadcn 컴포넌트는 구조 분해로 특정 속성을 빼고 나머지만 넘김
+      "@typescript-eslint/no-unused-vars": ["error", { ignoreRestSiblings: true }],
+    },
+  },
 ]);
 
 export default eslintConfig;
