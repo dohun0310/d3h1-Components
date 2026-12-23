@@ -11,10 +11,14 @@ d3h1 블로그, 이력서, 시간표 마법사에서 함께 쓰기 위한 React 
 
 ## 사용 방법
 
-패키지를 설치합니다.
+패키지를 설치합니다. 아직 npm에 배포하지 않았으므로, 이 저장소에서 `yarn pack`으로 만든 파일을 앱에서 설치합니다. 배포한 뒤에는 `yarn add @d3h1/components`로 설치합니다.
 
 ```bash
-yarn add @d3h1/components
+# d3h1-Components 저장소에서
+yarn pack -o d3h1-components.tgz
+
+# 앱 저장소에서
+yarn add @d3h1/components@file:../d3h1-Components/d3h1-components.tgz
 ```
 
 전역 CSS에서 Tailwind CSS 다음에 패키지 스타일을 불러옵니다. 패키지 스타일은 테마 변수를 정의하고, 컴포넌트 파일을 Tailwind CSS의 클래스 탐색 대상에 추가합니다.
@@ -52,6 +56,8 @@ yarn install --immutable
 ```bash
 npx shadcn@latest add <컴포넌트 이름>
 ```
+
+CLI가 만든 파일에는 이 저장소의 규칙을 직접 적용합니다. 입력 요소의 `shadow-xs`와 `dark:bg-input/30`을 지우고, 오버레이 배경은 `bg-background/80`으로 바꾸고, 화면에 보이는 문구와 화면 낭독기가 읽는 문구는 한국어로 바꿉니다. 다크 모드는 앱의 `dark` 변형을 따르므로, CLI가 `src/styles.css`에 `.dark` 클래스용 변수나 `@custom-variant dark`를 추가하면 지웁니다.
 
 ## 빌드
 
