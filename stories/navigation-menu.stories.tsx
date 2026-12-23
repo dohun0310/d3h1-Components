@@ -43,6 +43,7 @@ const meta = {
     layout: "padded",
   },
   args: {
+    "aria-label": "주 메뉴",
     viewport: true,
   },
   render: (args) => (
