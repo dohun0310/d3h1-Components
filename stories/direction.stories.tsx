@@ -58,11 +58,11 @@ const meta = {
         </Tabs>
         <div className="grid gap-3">
           <p className="text-sm font-medium">목표 학점</p>
-          <Slider defaultValue={[18]} min={12} max={21} />
+          <Slider aria-label="목표 학점" defaultValue={[18]} min={12} max={21} />
         </div>
         <div className="grid gap-3">
           <p className="text-sm font-medium">공강 요일</p>
-          <RadioGroup defaultValue="fri">
+          <RadioGroup aria-label="공강 요일" defaultValue="fri">
             {days.map((day) => (
               <div key={day.value} className="flex items-center gap-3">
                 <RadioGroupItem value={day.value} id={`day-off-${day.value}`} />

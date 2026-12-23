@@ -7,6 +7,7 @@ const meta = {
   title: "Components/Slider",
   component: Slider,
   args: {
+    "aria-label": "음량",
     defaultValue: [50],
     max: 100,
     step: 1,
