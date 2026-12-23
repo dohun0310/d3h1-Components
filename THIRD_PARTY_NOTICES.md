@@ -1,6 +1,6 @@
 # 서드 파티 고지
 
-`src/components/ui`, `src/hooks`, `src/lib`, `src/styles.css`의 코드 중 일부는 [shadcn/ui](https://github.com/shadcn-ui/ui)를 바탕으로 작성했습니다. shadcn/ui의 라이선스는 다음과 같습니다.
+`src/components/ui`, `src/hooks`, `src/lib`, `src/styles.css`, `src/shadcn.css`의 코드 중 일부는 [shadcn/ui](https://github.com/shadcn-ui/ui)를 바탕으로 작성했습니다. shadcn/ui의 라이선스는 다음과 같습니다.
 
 ```text
 MIT License
