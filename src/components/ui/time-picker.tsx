@@ -109,7 +109,7 @@ function TimePicker({
       <PopoverContent
         ref={attachContent}
         align="start"
-        className="flex w-auto flex-col gap-2 p-2"
+        className="flex w-auto flex-col gap-1 p-1"
         onOpenAutoFocus={(event) => {
           // 고른 항목이 있으면 그 항목에서, 없으면 시 목록 처음에서 시작한다.
           event.preventDefault()
@@ -120,7 +120,7 @@ function TimePicker({
           start?.focus({ preventScroll: true })
         }}
       >
-        <div className="flex gap-1">
+        <div className="flex">
           <TimeColumn
             label="시"
             items={hours}
@@ -145,7 +145,7 @@ function TimePicker({
               setValue("")
               setOpen(false)
             }}
-            className="h-8 cursor-pointer rounded-md text-sm text-muted-foreground outline-none hover:bg-accent hover:text-accent-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            className="mx-1 mb-1 h-8 cursor-pointer rounded-md text-sm text-muted-foreground outline-none hover:bg-accent hover:text-accent-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50"
           >
             지우기
           </button>
@@ -178,7 +178,8 @@ function TimeColumn({
         if (next) onSelect(next)
       }}
       data-slot="time-picker-column"
-      className="relative max-h-56 flex-col items-stretch overflow-y-auto overscroll-contain"
+      // 초점 링(3px)이 스크롤 영역에 잘리지 않도록 안쪽 여백을 둔다.
+      className="relative max-h-56 flex-col items-stretch overflow-y-auto overscroll-contain p-1"
     >
       {items.map((item) => (
         <ToggleGroupItem
