@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       publish: ${{ steps.version.outputs.publish }}
+      version: ${{ steps.version.outputs.version }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -30,6 +31,7 @@ jobs:
           name=$(node -p 'require("./package.json").name')
           version=$(node -p 'require("./package.json").version')
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
           if npm view "$name@$version" version >/dev/null 2>&1; then
             echo "$name@$version is already published"
             echo "publish=false" >> "$GITHUB_OUTPUT"
@@ -67,3 +69,22 @@ jobs:
         with:
           name: npm-package
       - run: npm publish ./package.tgz --access public --provenance --ignore-scripts
+
+  # npm 배포에 성공한 커밋에 v버전 태그와 GitHub Release를 만든다. 다시 실행해도 이미 있으면 건너뛴다.
+  release:
+    needs: [verify, publish]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Create tag and GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: v${{ needs.verify.outputs.version }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "$TAG release already exists"
+            exit 0
+          fi
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes --latest
