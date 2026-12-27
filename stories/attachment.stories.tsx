@@ -24,7 +24,7 @@ const timetableSvg = `
   <rect width="64" height="64" fill="#f4f4f5" />
   <rect x="6" y="8" width="14" height="20" rx="3" fill="#ffb85f" />
   <rect x="25" y="20" width="14" height="16" rx="3" fill="#33c2de" />
-  <rect x="44" y="10" width="14" height="24" rx="3" fill="#a97fff" />
+  <rect x="44" y="10" width="14" height="24" rx="3" fill="#ab89dd" />
   <rect x="6" y="36" width="14" height="18" rx="3" fill="#6bd88e" />
   <rect x="44" y="40" width="14" height="14" rx="3" fill="#ff6e6e" />
 </svg>`
